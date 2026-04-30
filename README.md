@@ -1,4 +1,4 @@
-# Smart Subscription Tracker
+# Smart Subscription Tracker..
 
 A web-based project to help users track their subscriptions and manage recurring payments.
 
