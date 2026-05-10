@@ -13,4 +13,4 @@ A web-based project to help users track their subscriptions and manage recurring
 - Git & GitHub
 
 ## Author
-Aditi Sharma
+Aditi Sharma.
